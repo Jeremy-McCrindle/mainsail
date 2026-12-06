@@ -5,6 +5,7 @@ import { mdiLinkVariant, mdiViewDashboardOutline } from '@mdi/js'
 import BaseMixin from '@/components/mixins/base'
 import { PrinterStateKlipperConfig } from '@/store/printer/types'
 import { GuiNavigationStateEntry } from '@/store/gui/navigation/types'
+import { routeNaviLink } from '@/fork/navigation'
 
 export interface NaviPoint {
     type: 'link' | 'route'
@@ -56,7 +57,7 @@ export default class NavigationMixin extends Mixins(BaseMixin) {
                     title: this.$t(`Router.${element.title}`),
                     orgTitle: element.title,
                     icon: element.icon,
-                    to: element.path,
+                    ...routeNaviLink(element, this.isMobile),
                     position,
                     visible,
                 } as NaviPoint)

@@ -7,6 +7,8 @@ import History from '../pages/History.vue'
 import Timelapse from '../pages/Timelapse.vue'
 import Machine from '../pages/Machine.vue'
 import { AsyncComponent, Component } from 'vue'
+import { discoverRoute } from '@/fork/discover'
+import type { Place } from '@/fork/discover'
 
 import {
     mdiMonitorDashboard,
@@ -127,6 +129,7 @@ const routes: AppRoute[] = [
         showInNavi: true,
         position: 90,
     },
+    discoverRoute,
     {
         title: null,
         component: null,
@@ -155,4 +158,6 @@ export interface AppRoute {
     children?: AppRoute[]
     position?: number
     fullscreen?: boolean
+    // Fork: on a phone the sidebar entry opens this address in a new tab instead (src/fork/navigation.ts)
+    mobileHref?: (place: Place) => string
 }

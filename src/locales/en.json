@@ -204,6 +204,10 @@
             "Timelapse": "Timelapse"
         }
     },
+    "Discover": {
+        "OpenDiscover": "Open Discover",
+        "PhoneHint": "On a phone, Discover opens in its own tab, with its own phone layout."
+    },
     "Editor": {
         "ConfigReference": "Config Reference",
         "DeviceDialog": "Devices",
@@ -1098,6 +1102,7 @@
     "Router": {
         "Console": "Console",
         "Dashboard": "Dashboard",
+        "Discover": "Discover",
         "G-Code Files": "G-Code Files",
         "G-Code Viewer": "G-Code Viewer",
         "Heightmap": "Heightmap",
